@@ -42,7 +42,7 @@ module list
 projdir="/project/6006056/cwcharle/fir-hifiasm/"
 
 # The scratch directory for hifiasm project results
-assemblyscratch="/scratch/cwcharle/fir-hifiasm"
+assemblyscratch="/scratch/cwcharle/fir-hifiasm/"
 
 # The path where you would like the job output to be placed
 out_dir_path="${assemblyscratch}/bwa"
@@ -50,7 +50,7 @@ log_archive_dir="${projdir}/copied_output_logs/bwa"
 
 # The path to the hifiasm results folder
 
-input_from_hifiasm="/scratch/cwcharle/fir-hifiasm/2026-Oct-19_15-35-12"
+input_from_hifiasm="${assemblyscratch}/hifiasm/2026-Oct-19_15-35-12"
 
 hap1_name="hifiasm.asm.hic.hap1.p_ctg.gfa"
 
@@ -138,6 +138,9 @@ HiC.bam 1 \
 -b \
 -@ 28 \
 -o ./HiC_filtered.bam
+
+# Copy concatenated fasta to output directory as well for AGPCorrect later
+gzip ../both_haps.fa > both_haps.fa.gz
 
 # Move output back to output directory in projects directory
 
