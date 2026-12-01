@@ -140,7 +140,7 @@ HiC.bam 1 \
 -o ./HiC_filtered.bam
 
 # Copy concatenated fasta to output directory as well for AGPCorrect later
-gzip ../both_haps.fa > both_haps.fa.gz
+gzip ../both_haps.fa
 
 # Move output back to output directory in projects directory
 
